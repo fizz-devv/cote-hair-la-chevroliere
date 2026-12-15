@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #FAF8F5;
+  --color-linen: #F3EFEA;
+  --color-sand: #E8E1D7;
+  --color-hairline: #E3DBD0;
+  --color-espresso: #1C1917;
+  --color-charcoal: #292524;
+  --color-stone-ink: #57534E;
+  --color-muted-ink: #78716C;
+  --color-brass: #9A7B56;
+  --color-brass-dark: #7E6240;
+  --color-brass-soft: #EFE7DB;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF8F5;
+  color: #1C1917;
+}
+
+body {
+  background-color: #FAF8F5;
+  color: #1C1917;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #EFE7DB;
+  color: #1C1917;
+}
+
+/* Smooth focus ring for keyboard accessibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #9A7B56;
+  outline-offset: 2px;
+}
