@@ -118,10 +118,10 @@ export function ServicesSection() {
             <div className="mt-6 border-t border-ivory/15 pt-5">
               <a
                 href={SALON.phone.href}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-ivory px-5 py-3 text-sm font-medium text-espresso transition-colors hover:bg-brass-soft"
+                className="inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ivory px-5 py-3 text-sm font-medium text-espresso transition-colors hover:bg-brass-soft"
               >
                 <Phone className="h-4 w-4 shrink-0 text-brass-dark" aria-hidden="true" />
-                <span>Demander un tarif · {SALON.phone.display}</span>
+                <span>Appeler · {SALON.phone.display}</span>
               </a>
             </div>
           </aside>

@@ -90,20 +90,20 @@ export function Hero() {
             </div>
 
             {/* CTAs */}
-            <div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center">
+            <div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
               <a
                 href={SALON.phone.href}
-                className="inline-flex items-center justify-center gap-2.5 rounded-full bg-espresso px-7 py-3.5 text-sm font-medium tracking-wide text-ivory shadow-sm transition-colors hover:bg-brass-dark"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-espresso px-6 py-3.5 text-sm font-medium tracking-wide text-ivory shadow-sm transition-colors hover:bg-brass-dark"
               >
                 <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>Appeler le salon · {SALON.phone.display}</span>
+                <span>Appeler · {SALON.phone.display}</span>
               </a>
               <a
                 href="#horaires-acces"
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-espresso/20 bg-ivory px-6 py-3.5 text-sm font-medium text-espresso transition-colors hover:border-brass hover:bg-linen"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-espresso/20 bg-ivory px-6 py-3.5 text-sm font-medium text-espresso transition-colors hover:border-brass hover:bg-linen"
               >
                 <Clock className="h-4 w-4 shrink-0 text-brass" aria-hidden="true" />
-                <span>Voir les horaires &amp; accès</span>
+                <span>Horaires &amp; accès</span>
               </a>
             </div>
 
