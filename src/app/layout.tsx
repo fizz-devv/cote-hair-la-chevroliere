@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { MobileActionBar } from "@/components/MobileActionBar";
 import { SALON, SITE_URL } from "@/lib/salon-data";
 import "./globals.css";
 
@@ -44,15 +47,15 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: "/",
     siteName: SALON.name,
-    title: `${SALON.name} — Salon de coiffure à La Chevrolière`,
+    title: `${SALON.name} — Coiffeur à La Chevrolière`,
     description:
-      "Coiffure femmes, hommes et enfants avec ou sans rendez-vous au 7 Rue Alfred Lemaître à La Chevrolière. Salon partenaire L'Oréal Professionnel, noté 4,7/5 (30 avis).",
+      "Salon de coiffure mixte femmes, hommes et enfants avec ou sans rendez-vous au 7 Rue Alfred Lemaître à La Chevrolière. Partenaire L'Oréal Professionnel, noté 4,7/5 (30 avis).",
     images: [
       {
         url: "/images/salon-hero.jpg",
         width: 1344,
         height: 756,
-        alt: `${SALON.name} — Salon de coiffure à La Chevrolière`,
+        alt: `${SALON.name} — Coiffeur à La Chevrolière`,
       },
     ],
   },
@@ -75,8 +78,11 @@ export default function RootLayout({
       lang="fr"
       className={`${cormorant.variable} ${jakarta.variable}`}
     >
-      <body className="min-h-screen bg-ivory text-espresso font-sans antialiased selection:bg-brass-soft selection:text-espresso">
-        {children}
+      <body className="flex min-h-screen flex-col bg-ivory font-sans text-espresso antialiased selection:bg-brass-soft selection:text-espresso">
+        <Header />
+        <div className="flex flex-1 flex-col">{children}</div>
+        <Footer />
+        <MobileActionBar />
       </body>
     </html>
   );

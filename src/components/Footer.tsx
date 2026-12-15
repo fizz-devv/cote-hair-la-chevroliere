@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { MapPin, Phone } from "lucide-react";
-import { SALON } from "@/lib/salon-data";
+import { NAV_LINKS, SALON } from "@/lib/salon-data";
 
 export function Footer() {
   return (
-    <footer className="border-t border-hairline bg-espresso pb-28 pt-14 text-ivory/85 md:pb-14">
+    <footer className="border-t border-hairline bg-espresso pb-28 pt-12 text-ivory/85 md:pb-12">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
@@ -14,10 +14,9 @@ export function Footer() {
             <p className="mt-1 text-[11px] uppercase tracking-[0.22em] text-brass-soft">
               Salon de coiffure mixte · Depuis {SALON.foundingYear}
             </p>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-ivory/70">
-              Femmes, hommes et enfants — coupes, coloration, balayage,
-              lissage, chignons, coiffure de mariée et soins{" "}
-              {SALON.partnerBrand}, avec ou sans rendez-vous.
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-ivory/70">
+              Femmes, hommes et enfants — avec ou sans rendez-vous. Partenaire{" "}
+              {SALON.partnerBrand}.
             </p>
           </div>
 
@@ -40,7 +39,7 @@ export function Footer() {
                 />
                 <a
                   href={SALON.phone.href}
-                  className="font-medium text-ivory transition-colors hover:text-brass-soft"
+                  className="whitespace-nowrap font-medium text-ivory transition-colors hover:text-brass-soft"
                 >
                   {SALON.phone.display}
                 </a>
@@ -50,53 +49,19 @@ export function Footer() {
 
           <div className="md:col-span-3">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brass-soft">
-              Liens utiles
+              Navigation
             </p>
             <ul className="mt-4 space-y-2 text-sm text-ivory/75">
-              <li>
-                <Link
-                  href="/#prestations"
-                  className="transition-colors hover:text-ivory"
-                >
-                  Prestations
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/#savoir-faire"
-                  className="transition-colors hover:text-ivory"
-                >
-                  Savoir-faire &amp; Soins
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/#horaires-acces"
-                  className="transition-colors hover:text-ivory"
-                >
-                  Horaires &amp; Accès
-                </Link>
-              </li>
-              <li>
-                <a
-                  href={SALON.links.loreal}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-colors hover:text-ivory"
-                >
-                  Fiche L&apos;Oréal Professionnel
-                </a>
-              </li>
-              <li>
-                <a
-                  href={SALON.links.acceslibre}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-colors hover:text-ivory"
-                >
-                  Fiche Acceslibre
-                </a>
-              </li>
+              {NAV_LINKS.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="transition-colors hover:text-ivory"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
               <li>
                 <Link
                   href="/mentions-legales"
@@ -109,14 +74,13 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col justify-between gap-3 border-t border-ivory/15 pt-6 text-xs text-ivory/55 sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col justify-between gap-3 border-t border-ivory/15 pt-6 text-xs text-ivory/55 sm:flex-row sm:items-center">
           <p>
             © {new Date().getFullYear()} {SALON.name} ({SALON.shortName}) —{" "}
-            {SALON.address.city}
+            {SALON.address.city} · Depuis {SALON.foundingYear}
           </p>
           <p>
-            Maquette de prévisualisation conçue à partir des informations
-            publiques vérifiées.
+            Maquette de prévisualisation — informations publiques vérifiées.
           </p>
         </div>
       </div>

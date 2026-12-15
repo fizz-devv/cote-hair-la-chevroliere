@@ -22,15 +22,21 @@ export interface ServiceUniverse {
   badge?: string;
 }
 
-export interface FaqItem {
-  id: string;
-  question: string;
-  answer: string;
+export interface NavItem {
+  href: string;
+  label: string;
 }
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
   "https://cote-hair-la-chevroliere.vercel.app";
+
+export const NAV_LINKS: NavItem[] = [
+  { href: "/", label: "Accueil" },
+  { href: "/prestations", label: "Prestations" },
+  { href: "/salon", label: "Le salon" },
+  { href: "/contact", label: "Contact" },
+];
 
 export const SALON = {
   name: "Côté Hair Féminin Masculin",
@@ -155,86 +161,46 @@ export const SERVICE_UNIVERSES: ServiceUniverse[] = [
     id: "coupes-coiffage",
     number: "01",
     title: "Coupes & Coiffage",
-    subtitle: "Femmes, hommes, adultes et enfants — avec ou sans rendez-vous.",
+    subtitle: "Femmes, hommes et enfants, avec ou sans rendez-vous.",
     items: [
       "Coupe femme",
       "Coupe homme",
       "Coupe enfant",
-      "Brushing et mise en forme",
+      "Brushing",
     ],
   },
   {
     id: "couleur-lumiere",
     number: "02",
-    title: "Couleur & Lumière",
-    subtitle: "Nuances sur mesure adaptées à votre carnation et à la fibre.",
+    title: "Couleur, Mèches & Balayage",
+    subtitle: "Colorations et éclaircissements adaptés à vos cheveux.",
     items: ["Coloration", "Mèches", "Balayage"],
   },
   {
     id: "forme-extensions",
     number: "03",
-    title: "Forme & Extensions",
-    subtitle: "Texture, mouvement durable et longueur sur mesure.",
+    title: "Lissage, Permanente & Extensions",
+    subtitle: "Mise en forme durable et pose d'extensions.",
     items: ["Lissage", "Permanente", "Pose d'extensions"],
   },
   {
     id: "soins-diagnostic",
     number: "04",
     title: "Soins & Diagnostic",
-    subtitle:
-      "Protocoles capillaires ciblés avec les gammes L'Oréal Professionnel.",
+    subtitle: "Protocoles capillaires L'Oréal Professionnel.",
     badge: "L'Oréal Professionnel",
     items: [
-      "Diagnostic capillaire personnalisé",
-      "Shampoings professionnels adaptés",
+      "Diagnostic capillaire",
+      "Shampoings professionnels",
       "Masques et soins réparateurs des cheveux",
     ],
   },
   {
     id: "mariage-chignons",
     number: "05",
-    title: "Mariage & Chignons",
-    subtitle: "Coiffures travaillées pour vos cérémonies et grands moments.",
+    title: "Chignon & Coiffure de mariée",
+    subtitle: "Coiffures travaillées pour cérémonies et événements.",
     items: ["Coiffure de mariée", "Chignon"],
-  },
-];
-
-export const FAQ_ITEMS: FaqItem[] = [
-  {
-    id: "rendez-vous",
-    question: "Faut-il prendre rendez-vous pour venir chez Côté Hair ?",
-    answer:
-      "Le salon accueille femmes, hommes et enfants avec ou sans rendez-vous. Pour garantir votre créneau — notamment pour une coloration, un balayage, un lissage, une pose d'extensions ou une coiffure de mariée — nous vous conseillons d'appeler directement au 02 40 04 37 65.",
-  },
-  {
-    id: "horaires",
-    question: "Quels sont les horaires d'ouverture à La Chevrolière ?",
-    answer:
-      "Le salon est ouvert du mardi au samedi : mardi de 09h15 à 12h00 et de 14h00 à 19h00, mercredi de 09h00 à 12h00 et de 14h00 à 19h00, jeudi de 09h00 à 12h00 et de 14h00 à 18h30, puis en journée continue le vendredi de 09h15 à 19h00 et le samedi de 09h00 à 16h30. Fermé le dimanche et le lundi.",
-  },
-  {
-    id: "tarifs",
-    question: "Comment connaître les tarifs des prestations ?",
-    answer:
-      "Les tarifs dépendent de la prestation souhaitée, de la longueur et de la nature du cheveu. Ils vous sont communiqués en toute transparence directement au salon ou par téléphone au 02 40 04 37 65 après un diagnostic personnalisé.",
-  },
-  {
-    id: "prestations",
-    question: "Quelles prestations propose le salon Côté Hair Féminin Masculin ?",
-    answer:
-      "Le salon propose les coupes femme, homme et enfant, le brushing, la coloration, les mèches, le balayage, le lissage, la permanente, la pose d'extensions, les chignons et coiffures de mariée, ainsi que le diagnostic capillaire et les soins réparateurs.",
-  },
-  {
-    id: "produits",
-    question: "Quels produits sont utilisés pour les soins des cheveux ?",
-    answer:
-      "Côté Hair Féminin Masculin est salon partenaire L'Oréal Professionnel et utilise leurs shampoings, masques et soins réparateurs sélectionnés en fonction de votre diagnostic capillaire.",
-  },
-  {
-    id: "stationnement",
-    question: "Où se situe le salon et peut-on stationner à proximité ?",
-    answer:
-      "Le salon est situé au 7 Rue Alfred Lemaître, 44118 La Chevrolière, dans le centre-bourg, avec un parking adapté à proximité. L'établissement est également référencé sur la plateforme publique Acceslibre.",
   },
 ];
 
@@ -259,7 +225,7 @@ export function buildHairSalonJsonLd() {
     telephone: SALON.phone.e164,
     foundingDate: String(SALON.foundingYear),
     description:
-      "Salon de coiffure mixte à La Chevrolière depuis 2004 : coupes femmes, hommes et enfants, coloration, mèches, balayage, lissage, chignons, coiffure de mariée, extensions et soins L'Oréal Professionnel.",
+      "Salon de coiffure mixte à La Chevrolière depuis 2004 : coupes femmes, hommes et enfants, coloration, mèches, balayage, lissage, permanente, extensions, chignons, coiffure de mariée et soins L'Oréal Professionnel.",
     address: {
       "@type": "PostalAddress",
       streetAddress: SALON.address.street,

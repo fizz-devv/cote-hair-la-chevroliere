@@ -11,7 +11,7 @@ export function MobileActionBar() {
       <div className="mx-auto grid max-w-md grid-cols-2 gap-3">
         <a
           href={SALON.phone.href}
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-espresso px-4 py-3 text-sm font-medium text-ivory transition-colors active:bg-brass-dark"
+          className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-espresso px-4 py-3 text-sm font-medium text-ivory transition-colors active:bg-brass-dark"
           aria-label={`Appeler le salon au ${SALON.phone.display}`}
         >
           <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -21,10 +21,13 @@ export function MobileActionBar() {
           href={SALON.links.googleMapsDirections}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 rounded-full border border-espresso/20 bg-linen px-4 py-3 text-sm font-medium text-espresso transition-colors active:border-brass"
+          className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-espresso/20 bg-linen px-4 py-3 text-sm font-medium text-espresso transition-colors active:border-brass"
           aria-label="Ouvrir l'itinéraire vers le salon sur Google Maps"
         >
-          <Navigation className="h-4 w-4 shrink-0 text-brass" aria-hidden="true" />
+          <Navigation
+            className="h-4 w-4 shrink-0 text-brass"
+            aria-hidden="true"
+          />
           <span>Itinéraire</span>
         </a>
       </div>
