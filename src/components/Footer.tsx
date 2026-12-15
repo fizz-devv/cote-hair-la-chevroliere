@@ -80,7 +80,8 @@ export function Footer() {
             {SALON.address.city} · Depuis {SALON.foundingYear}
           </p>
           <p>
-            Maquette de prévisualisation — informations publiques vérifiées.
+            Maquette de démonstration — textes, prestations détaillées et
+            visuels indicatifs à valider avec la gérante.
           </p>
         </div>
       </div>

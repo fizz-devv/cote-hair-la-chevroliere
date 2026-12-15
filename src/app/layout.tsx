@@ -79,6 +79,16 @@ export default function RootLayout({
       className={`${cormorant.variable} ${jakarta.variable}`}
     >
       <body className="flex min-h-screen flex-col bg-ivory font-sans text-espresso antialiased selection:bg-brass-soft selection:text-espresso">
+        <div
+          role="note"
+          className="border-b border-hairline bg-linen px-4 py-2 text-center text-[11px] leading-snug text-stone-ink sm:text-xs"
+        >
+          <span className="font-semibold text-espresso">
+            Maquette de démonstration
+          </span>{" "}
+          — textes de présentation, prestations détaillées et visuels indicatifs
+          à valider avec la gérante.
+        </div>
         <Header />
         <div className="flex flex-1 flex-col">{children}</div>
         <Footer />

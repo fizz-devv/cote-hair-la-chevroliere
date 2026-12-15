@@ -36,23 +36,31 @@ export default function MentionsLegalesPage() {
       <div className="mt-10 space-y-8 text-sm leading-relaxed text-stone-ink">
         <section className="rounded-2xl border border-brass/35 bg-linen/70 p-6">
           <h2 className="font-serif text-2xl font-medium text-espresso">
-            Avertissement — Maquette de prévisualisation
+            Avertissement — Maquette de démonstration
           </h2>
           <p className="mt-3">
             Ce site est une{" "}
             <strong className="font-medium text-espresso">
-              maquette de prévisualisation
+              maquette de démonstration
             </strong>{" "}
-            réalisée exclusivement à partir d&apos;informations publiques
-            vérifiées concernant le salon{" "}
+            conçue pour le salon{" "}
             <strong className="font-medium text-espresso">{SALON.name}</strong>.
-            Les photographies affichées sont des visuels d&apos;ambiance
-            provisoires destinés à être remplacés par les photographies
-            officielles du salon. L&apos;ensemble des informations (horaires,
-            adresse exacte, grille tarifaire, coordonnées de contact et mentions
-            d&apos;hébergement définitives) fera l&apos;objet d&apos;une
-            validation par la direction du salon avant toute mise en ligne
-            officielle.
+            Les coordonnées de base et informations légales ci-dessous (nom,
+            adresse, téléphone, SIREN, note publique, référencement{" "}
+            {SALON.partnerBrand}) proviennent d&apos;annuaires publics vérifiés.
+            En revanche, les{" "}
+            <strong className="font-medium text-espresso">
+              textes de présentation, la liste détaillée des prestations, les
+              horaires exacts et les visuels d&apos;ambiance
+            </strong>{" "}
+            sont présentés à titre{" "}
+            <strong className="font-medium text-espresso">
+              indicatif et provisoire
+            </strong>{" "}
+            : ils ne constituent pas des contenus officiels du salon et devront
+            être validés, adaptés ou remplacés avec la gérante (grille
+            tarifaire, photos réelles et mentions définitives) avant toute mise
+            en ligne officielle.
           </p>
         </section>
 

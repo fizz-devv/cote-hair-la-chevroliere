@@ -52,6 +52,11 @@ export default function PrestationsPage() {
             Accueil femmes, hommes et enfants, avec ou sans rendez-vous, au{" "}
             {SALON.address.street}.
           </p>
+          <p className="mt-3 max-w-2xl text-xs italic text-muted-ink">
+            Liste de prestations présentée à titre indicatif dans cette maquette
+            (d&apos;après les annuaires publics) — à confirmer et personnaliser
+            avec la gérante avant mise en ligne officielle.
+          </p>
         </div>
       </section>
 

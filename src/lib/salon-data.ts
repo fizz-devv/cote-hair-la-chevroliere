@@ -75,8 +75,6 @@ export const SALON = {
       "https://www.google.com/maps/dir/?api=1&destination=7+Rue+Alfred+Lema%C3%AEtre%2C+44118+La+Chevroli%C3%A8re%2C+France",
     googleMapsPlace:
       "https://www.google.com/maps/search/?api=1&query=C%C3%B4t%C3%A9+Hair+F%C3%A9minin+Masculin+7+Rue+Alfred+Lema%C3%AEtre+44118+La+Chevroli%C3%A8re",
-    openStreetMap:
-      "https://www.openstreetmap.org/?mlat=47.0908&mlon=-1.6119#map=17/47.0908/-1.6119",
     loreal: "https://salon-fr.lorealprofessionnel.com/20086-cote-hair",
     acceslibre:
       "https://acceslibre.beta.gouv.fr/app/44-la-chevroliere/a/coiffure/erp/cote-hair-feminin-masculin/",
@@ -90,7 +88,7 @@ export const SALON = {
     "Sud de Nantes",
   ],
   imageDisclaimer:
-    "Visuel d'ambiance — à remplacer par les photographies du salon",
+    "Visuel d'ambiance indicatif (maquette) — à remplacer par les photographies du salon",
 } as const;
 
 export const OPENING_HOURS: DaySchedule[] = [

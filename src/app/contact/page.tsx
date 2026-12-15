@@ -1,12 +1,5 @@
 import type { Metadata } from "next";
-import {
-  ArrowUpRight,
-  Car,
-  MapPin,
-  Navigation,
-  Phone,
-  Star,
-} from "lucide-react";
+import { Car, MapPin, Navigation, Phone, Star } from "lucide-react";
 import { OpeningHoursCard } from "@/components/OpeningHoursCard";
 import { SALON } from "@/lib/salon-data";
 
@@ -121,7 +114,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-hairline pt-5 text-xs text-stone-ink">
+            <div className="mt-6 border-t border-hairline pt-5 text-xs text-stone-ink">
               <p className="flex items-center gap-2">
                 <Car
                   className="h-4 w-4 shrink-0 text-brass"
@@ -129,15 +122,6 @@ export default function ContactPage() {
                 />
                 <span>Parking adapté à proximité · Centre-bourg</span>
               </p>
-              <a
-                href={SALON.links.openStreetMap}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-medium text-brass-dark underline decoration-brass/40 underline-offset-2 hover:text-espresso"
-              >
-                <span>OpenStreetMap</span>
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
             </div>
           </section>
         </div>

@@ -61,8 +61,12 @@ export default function SalonPage() {
               <p className="mt-4 text-base leading-relaxed text-stone-ink">
                 Implanté au centre-bourg de {SALON.address.city} depuis{" "}
                 {SALON.foundingYear}, le salon accueille femmes, hommes, adultes
-                et enfants, avec ou sans rendez-vous. Chaque visite s&apos;appuie
-                sur le conseil coiffure et un diagnostic adapté à vos cheveux.
+                et enfants, avec ou sans rendez-vous.
+              </p>
+              <p className="mt-2.5 text-xs italic text-muted-ink">
+                Présentation éditoriale et visuels d&apos;ambiance proposés à
+                titre indicatif dans cette maquette — à valider et remplacer par
+                les textes et photos du salon.
               </p>
 
               <div className="mt-6 inline-flex flex-wrap items-center gap-2.5 rounded-2xl border border-hairline bg-linen/80 px-4 py-2.5 text-sm">
