@@ -86,8 +86,14 @@ export default function ContactPage() {
                 <span className="text-stone-ink">
                   ({SALON.rating.count} avis)
                 </span>
+                <span
+                  className="hidden text-muted-ink sm:inline"
+                  aria-hidden="true"
+                >
+                  ·
+                </span>
                 <span className="text-xs text-muted-ink">
-                  · {SALON.rating.sourceLabel}
+                  {SALON.rating.sourceLabel}
                 </span>
               </div>
 
